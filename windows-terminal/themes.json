@@ -1,9 +1,10 @@
 {
-    "defaults": 
+    "defaults":
     {
-        "font": 
+        "colorScheme": "One Half Dark",
+        "font":
         {
-            "face": "JetBrainsMono Nerd Font Propo",
+            "face": "JetBrainsMono NFP",
             "size": 10.0
         },
         "opacity": 0
